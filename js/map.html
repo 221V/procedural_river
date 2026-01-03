@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>map island with rivers</title>
+<style>
+body{margin:0}
+canvas{display:block}
+</style>
+</head>
+<body>
+
+<canvas id="diagram-noise-ordering" width="1000" height="1000" class="clickable"></canvas>
+<button id="download" data-id="diagram-noise-ordering">Download Canvas</button>
+
+<script>
+// https://www.redblobgames.com/x/1723-procedural-river-growing/
+// https://htmlcolors.com/hsl-to-rgb
+
+let module = {};
+</script>
+<script src="delaunator.js" defer></script>
+<script src="dual-graph-ghost.js" defer></script>
+<script src="points.js" defer></script>
+<script src="simplex-noise.js" defer></script>
+<script src="river-growing.js" defer></script>
+<script>
+function save(){
+  let el = this;
+  let canvas = document.querySelector('#' + el.dataset.id);
+  let canvasUrl = canvas.toDataURL("image/png", 0.98);
+  const createEl = document.createElement('a');
+  createEl.href = canvasUrl;
+  createEl.download = "download-this-canvas";
+  createEl.click();
+  createEl.remove();
+};
+
+document.querySelector('#download').addEventListener('click', save);
+</script>
+</body>
+</html>
