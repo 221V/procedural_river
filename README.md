@@ -1,7 +1,7 @@
 # procedural rivers generation
 
 zig port (partial, todo fix && other demo-examples),  
-js from (https://www.redblobgames.com/x/1723-procedural-river-growing/](https://www.redblobgames.com/x/1723-procedural-river-growing/)  
+js from [https://www.redblobgames.com/x/1723-procedural-river-growing/](https://www.redblobgames.com/x/1723-procedural-river-growing/)  
 
 zig 0.14.1
 ```
